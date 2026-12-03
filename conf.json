@@ -26,14 +26,14 @@
     "main": {
       "kicker": "Comienza el viaje",
       "label": "Explorar Smart Port",
-      "url": "https://example.com/smartport",
+      "url": "#",
       "target": "_top"
     },
     "apps": {
       "kicker": "Ecosistema",
       "label": "Otras aplicaciones",
       "description": "Cuadros de mando, mapas temáticos y herramientas del puerto.",
-      "url": "https://example.com/aplicaciones",
+      "url": "https://gis.portcastello.com/portal/apps/sites/#/experiencia-puerto-de-castellon/p%C3%A1ginas/aplicaciones",
       "target": "_top"
     }
   },
