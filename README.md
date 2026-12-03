@@ -1,17 +1,7 @@
 # Puerto de Castellón · Smart Port — Landing de entrada
 
 Pantalla única a tamaño completo, pensada para cargarse en un **iframe a pantalla completa
-dentro de ArcGIS Hub** (la cabecera la pone Hub). Sin dependencias ni proceso de build.
-
-```
-index.html
-conf.json              ← todo lo configurable (enlaces, textos, colores, partículas)
-css/style.css
-js/index.js            ← puerto de partículas, interacción y transición de salida
-resources/
-  images/              ← logo.svg, favicon.svg, grid.svg
-  fonts/fonts.css      ← Sora, Inter, JetBrains Mono (Google Fonts o .woff2 locales)
-```
+dentro de ArcGIS Hub** (la cabecera la pone Hub). 
 
 ## Qué hace
 
@@ -45,12 +35,3 @@ resources/
 | `sea`        | Filas, separación y amplitud de las olas |
 | `ripple`     | Velocidad y fuerza de la onda al hacer clic |
 | `transition` | Activar/desactivar la transición warp y su duración (ms) |
-
-## Ejecutar en local
-
-`conf.json` se lee con `fetch`, así que hay que servir la carpeta por HTTP
-(con doble clic en `index.html` funciona, pero con los valores por defecto del JS y sin URLs):
-
-```powershell
-python -m http.server 5510
-```
