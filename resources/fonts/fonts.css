@@ -1,0 +1,19 @@
+/*
+ * Tipografías del proyecto
+ * ------------------------------------------------------------
+ *  - Sora           → titulares (geométrica, futurista y elegante)
+ *  - Inter          → texto corrido
+ *  - JetBrains Mono → datos, métricas y etiquetas técnicas
+ *
+ * Por defecto se cargan desde Google Fonts. Para servirlas en local
+ * (sin dependencias externas), descarga los .woff2 en esta carpeta
+ * y sustituye el @import por bloques @font-face, por ejemplo:
+ *
+ * @font-face {
+ *   font-family: "Sora";
+ *   src: url("./Sora-Variable.woff2") format("woff2");
+ *   font-weight: 100 800;
+ *   font-display: swap;
+ * }
+ */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap");

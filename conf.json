@@ -1,0 +1,78 @@
+{
+  "site": {
+    "title": "Puerto de Castellón · Smart Port"
+  },
+
+  "theme": {
+    "background": "#050B18",
+    "surface": "#0A1630",
+    "primary": "#4FF0FF",
+    "secondary": "#7B8CFF",
+    "accent": "#E7C987",
+    "success": "#5CFFB0",
+    "text": "#E9F1FF",
+    "muted": "#8A9BBF"
+  },
+
+  "content": {
+    "eyebrow": "Gemelo digital",
+    "titleTop": "Un puerto",
+    "titleHighlight": "inteligente",
+    "subtitle": "Un espacio digital donde datos, energía y logística convergen para anticipar cada escala. Entra y descubre el puerto vivo.",
+    "hint": "Mueve el cursor · Haz clic para emitir una onda"
+  },
+
+  "links": {
+    "main": {
+      "kicker": "Comienza el viaje",
+      "label": "Explorar Smart Port",
+      "url": "https://example.com/smartport",
+      "target": "_top"
+    },
+    "apps": {
+      "kicker": "Ecosistema",
+      "label": "Otras aplicaciones",
+      "description": "Cuadros de mando, mapas temáticos y herramientas del puerto.",
+      "url": "https://example.com/aplicaciones",
+      "target": "_top"
+    }
+  },
+
+  "particles": {
+    "count": 110,
+    "linkDistance": 130,
+    "linkOpacity": 0.2,
+    "speed": 0.3,
+    "size": [0.6, 2.2],
+    "mouseRadius": 230,
+    "swirl": 0.35
+  },
+
+  "port": {
+    "gap": 6,
+    "spring": 0.05,
+    "damping": 0.86,
+    "mouseRadius": 130,
+    "mouseForce": 3,
+    "reflection": true,
+    "scanInterval": 7,
+    "turbineSpeed": 0.9,
+    "intro": true
+  },
+
+  "sea": {
+    "rows": 10,
+    "spacing": 18,
+    "amplitude": 4
+  },
+
+  "ripple": {
+    "speed": 750,
+    "strength": 3.5
+  },
+
+  "transition": {
+    "enabled": true,
+    "duration": 1100
+  }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puerto de Castellón · Smart Port</title>
+  <meta name="description" content="Puerto de Castellón Smart Port: acceso al visor del puerto inteligente y al ecosistema de aplicaciones." />
+  <meta name="theme-color" content="#050B18" />
+  <link rel="icon" type="image/svg+xml" href="resources/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="resources/fonts/fonts.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="resources/fonts/fonts.css" /></noscript>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Escena: puerto de partículas, mar y constelación -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Marco HUD -->
+  <div class="frame" aria-hidden="true">
+    <span class="frame__c frame__c--tl"></span>
+    <span class="frame__c frame__c--tr"></span>
+    <span class="frame__c frame__c--bl"></span>
+    <span class="frame__c frame__c--br"></span>
+  </div>
+
+  <main class="ui" id="ui">
+    <section class="hero">
+      <p class="eyebrow fx" style="--i:1" data-conf="content.eyebrow">Gemelo digital</p>
+
+      <h1 class="title">
+        <span class="line"><span style="--i:2" data-conf="content.titleTop">Un puerto</span></span>
+        <span class="line"><span class="gradient-text" style="--i:3" data-conf="content.titleHighlight">inteligente</span></span>
+      </h1>
+
+      <p class="subtitle fx" style="--i:4" data-conf="content.subtitle">
+        Un espacio digital donde datos, energía y logística convergen para anticipar cada escala.
+        Entra y descubre el puerto vivo.
+      </p>
+
+      <div class="cta fx" style="--i:5">
+        <a class="portal" id="ctaMain" href="#" target="_top" data-magnetic>
+          <span class="portal__core" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8"/><path d="M24 2v8M24 38v8M2 24h8M38 24h8"/><path class="radar" d="M24 24 L35 13"/></svg>
+          </span>
+          <span class="portal__text">
+            <small class="mono" data-conf="links.main.kicker">Comienza el viaje</small>
+            <strong data-conf="links.main.label">Explorar Smart Port</strong>
+          </span>
+          <span class="portal__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="bottom">
+      <div class="apps fx" style="--i:6">
+        <p class="apps__label mono" data-conf="links.apps.kicker">Ecosistema</p>
+        <a class="apps__card" id="ctaApps" href="#" target="_top" data-magnetic="soft">
+          <span class="apps__orbit" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+            <b></b>
+          </span>
+          <span class="apps__text">
+            <strong data-conf="links.apps.label">Otras aplicaciones</strong>
+            <em data-conf="links.apps.description">Cuadros de mando, mapas temáticos y herramientas del puerto.</em>
+          </span>
+          <span class="apps__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <p class="hint mono fx" style="--i:7" id="hint">
+        <span class="hint__icon" aria-hidden="true"></span>
+        <span data-conf="content.hint">Mueve el cursor · Haz clic para emitir una onda</span>
+      </p>
+    </footer>
+  </main>
+
+  <!-- Transición de salida -->
+  <div class="warp" id="warp" aria-hidden="true"></div>
+
+  <script src="js/index.js" defer></script>
+</body>
+</html>
