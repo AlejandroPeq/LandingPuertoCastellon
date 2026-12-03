@@ -26,7 +26,7 @@
     "main": {
       "kicker": "Comienza el viaje",
       "label": "Explorar Smart Port",
-      "url": "https://gis.portcastello.com/portal/apps/sites/#/experiencia-puerto-de-castellon/",
+      "url": "",
       "target": "_top"
     },
     "apps": {
