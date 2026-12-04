@@ -25,7 +25,7 @@
   "links": {
     "main": {
       "kicker": "Comienza el viaje",
-      "label": "Explorar Smart Port",
+      "label": "Smart Port GIS",
       "url": "https://gis.portcastello.com/VISOR_GIS_DIRECCION/",
       "target": "_top"
     },
